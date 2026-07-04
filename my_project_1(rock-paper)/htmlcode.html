@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="csscode.css">
+</head>
+
+<body>
+  <div class="mainbody">
+    <p class="header">Rock Paper Scissors</p>
+    <div class="optionlist">
+      <div class="option">
+        <button class="gamebutton" onclick="
+          playGame('Rock');
+          "> <img src="Rock.png" alt="icon">
+        </button>
+        <p>
+          Rock
+        </p>
+      </div>
+      <div class="option">
+        <button class="gamebutton" onclick="
+          playGame('Paper');
+          "> <img src="Paper.png" alt="icon">
+        </button>
+        <p>
+          Paper
+        </p>
+      </div>
+      <div class="option">
+        <button class="gamebutton" onclick="
+          playGame('Scissors');
+          "> <img src="Scissors.png" alt="icon">
+        </button>
+        <p>
+          Scissors
+        </p>
+      </div>
+    </div>
+
+
+    <p class="js-result"></p>
+    <div class="js-moves"></div>
+    <p class="js-score"></p>
+
+    <div>
+      <button class="reset" onclick="resetscore() ; " ">Reset Score
+      </button>
+
+      <button class=" autop" onclick="autoplay() ;">
+        Auto Play
+      </button>
+    </div>
+
+  </div>
+
+  <script src="jscode.js"></script>
+</body>
+
+</html>
