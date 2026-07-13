@@ -76,6 +76,7 @@ p {
     color: rgb(240 240 240);
     font-weight: 600;
     margin: 0px 10px;
+    cursor: pointer;
 }
 
 .js-score {
@@ -95,4 +96,11 @@ p {
     padding: 10px 10px 20px 10px;
     border: solid;
     border-radius: 10px;
+}
+.tie {} 
+.win {
+    color: rgb(38, 178, 38) ;
+}
+.lose {
+    color: rgb(208, 7, 7);
 }
